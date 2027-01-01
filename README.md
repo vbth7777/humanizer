@@ -43,7 +43,7 @@ When a draft already works, Humanizer leaves it alone:
 
 > I liked the prototype, though the onboarding still feels a little clunky.
 
-Humanizer checks [26 writing patterns](#the-26-patterns) drawn from Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and edits to real drafts.
+Humanizer checks [29 writing patterns](#the-29-patterns) drawn from Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and edits to real drafts.
 
 ## Match your voice
 
@@ -159,7 +159,7 @@ The same export speedup reads differently depending on where it goes:
 
 Humanizer reads the full draft before changing anything, keeping specific details that sound like the writer and rewriting passages that feel generic or stiff. Before returning the edit, it checks the rewrite against the original so quotes, numbers, and conclusions stay intact.
 
-## The 26 patterns
+## The 29 patterns
 
 The patterns are ordered strongest first. One word or punctuation mark rarely proves much on its own, so the weaker patterns only trigger when other tells show up nearby. Full rules and exceptions are in [SKILL.md](SKILL.md).
 
@@ -218,6 +218,14 @@ The patterns are ordered strongest first. One word or punctuation mark rarely pr
 | # | Pattern | Before | After |
 |---|---|---|---|
 | 26 | **Re-explaining what the reader knows** | As you know, we need 99% of requests under 400 ms before launch. Across 41,228 requests, 99.4% finished under 400 ms, so we can ship today. | We can ship today: 99.4% of 41,228 requests finished under 400 ms, beating our 99% target. |
+
+### G. Late-2026 drafting habits
+
+| # | Pattern | Before | After |
+|---|---|---|---|
+| 27 | **Corrective-framing disclaimers** | The study describes the prototype as an early test rather than a validated clinical system. It does not establish causation. | The prototype is still in early testing, not validated for clinical use. It does not show causation. |
+| 28 | **Over-citing primary or tertiary listings** | Official listings identify the firm as a registered vendor. | The firm is a registered vendor. |
+| 29 | **Broad-discussion and online-presence padding** | The release shaped broader discussions about data ownership and privacy. The company maintains a strong digital presence on Instagram. | Users debated data ownership and privacy after the release. The company is active on Instagram. |
 
 ## Full example
 

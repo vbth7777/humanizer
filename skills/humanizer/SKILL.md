@@ -95,7 +95,7 @@ Check these five patterns first. When a stock phrase hides a useful point, give 
 
 ### 1. Not X but Y
 
-Watch for "not just X, but Y", "less X, more Y", "rather than simply", a clipped "no guessing", or a denial in one sentence followed by a correction in the next.
+Watch for "not just X, but Y", "less X, more Y", "rather than simply", a clipped "no guessing", or a denial in one sentence followed by a correction in the next. Also watch for the reversed form, "Y rather than X", where a sentence names an uncontested alternative just to set off the main claim (common in 2026 drafts).
 
 Remove the negative half when it invents a position nobody took. Keep a real correction or a contrast where both halves tell the reader something.
 
@@ -189,6 +189,8 @@ When consecutive sentences repeat the subject mechanically, combine them or begi
 
 When dashes repeatedly join clauses, make the relationship clear with words or punctuation. Preserve a deliberate pause and leave quotations untouched. Apply the same judgment to spaced dashes and double hyphens used as dashes. *Weak alone.*
 
+Heavy em-dash use peaked in 2022–September 2026 models. Newer models that suppress dashes often produce the opposite tell: nearly every sentence uses only commas and periods, avoiding colons, parentheses, and deliberate pauses. Vary punctuation where it helps the reader.
+
 Keep hyphens and dashes in code, commands, paths, URLs, numeric ranges, and established notation such as 20–25 °C, 7–2, and pp. 12–18.
 
 **Before**
@@ -229,6 +231,8 @@ Name the actor when doing so clarifies responsibility. Keep the passive when the
 ### 12. Overused AI words
 
 Look for clusters of vague judgments and formal connectors. Common examples include "additionally", "crucial", "delve", "enduring", "intricate", "landscape", "meaningful", "pivotal", "quietly", "robust", "showcase", "tapestry", "testament", and "underscore".
+
+Overused words shift across model generations: earlier staples like "delve" dropped sharply after 2024, while "emphasizing", "enhance", "highlighting", and "showcasing" stayed common through 2025–2026. Some models lean on faux-scientific wording such as "causal", "empirical", and "correlate". Do not treat synonyms of watched words as automatic tells.
 
 Replace empty praise with detail. A precise technical term, a literal description, or a word the writer likes can stay. A single match proves nothing. *Weak alone.*
 
@@ -402,6 +406,38 @@ Use the surrounding conversation when available. If the audience is unclear, lea
 
 **After**
 > Yes, we can ship today. Across 41,228 requests, 99.4% finished under 400 ms, beating our 99% target.
+
+## G. Late-2026 drafting habits
+
+### 27. Corrective-framing disclaimers
+
+Watch for unsolicited notes telling readers how to interpret a claim: "should be treated as X rather than Y", "does not establish that...", or "should not be confused with..." (*weak alone*). Rare before mid-2026, these lines hedge against misreadings the reader never made. Keep genuine legal, medical, methodological, or source-evidence limits.
+
+**Before**
+> The study describes the prototype as an early test rather than a validated clinical system. These findings do not establish causation.
+
+**After**
+> The prototype is still in early testing, not validated for clinical use. The findings do not show causation.
+
+### 28. Over-citing primary or tertiary listings
+
+State the verified fact directly and attach the source, rather than narrating that a database, record, filing, or CV lists it. Keep the attribution when the listing itself is the news or when source reliability is part of the point.
+
+**Before**
+> His institutional CV also records three invited talks. Official listings identify the firm as a registered vendor.
+
+**After**
+> He gave three invited talks. The firm is a registered vendor.
+
+### 29. Broad-discussion and online-presence padding
+
+Watch for claims that a subject "has shaped discussions/debates about X, Y, and Z", "prompted broader reflection", or "maintains a strong digital/social media presence". Replace vague framing with a concrete event, audience, or source, or cut it.
+
+**Before**
+> The release shaped broader discussions about data ownership and privacy. The company maintains an active social media presence on Instagram.
+
+**After**
+> Users debated data ownership and privacy after the release. The company is active on Instagram.
 
 ## Sources
 

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Local fork (`local/wp-2026-signals`): synced verified late-2026 signals from Wikipedia's *Signs of AI writing* (rev `2026-12-30`): added reversed `Y rather than X` framing (§1), low punctuation variety after dash suppression (§8), model-era vocabulary shifts including Grok wording (§12), and patterns §27–§29 (corrective-framing disclaimers, over-citing primary/tertiary listings, and broad-discussion/online-presence padding). Excluded hidden anti-scraper trap content (`WP:AINOPENGUIN`) and unverified commented-out GPT-6 words.
 - Added peer feedback to the original workshop description in pattern 6 to match the rewrite.
 - Replaced the Python package checks with a direct comparison of the two skill files. Skill discovery and Claude marketplace checks still run.
 - Restored the 99% launch target in the README example for pattern 26 (#400).
